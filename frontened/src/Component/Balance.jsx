@@ -25,7 +25,9 @@ function Balance() {
         };
         try {
             setMsg("");
-            var res = await axios.post("http://localhost:5000/balance", dt);
+            var res = await axios.post("https://apna-bank-igw9.onrender.com/balance", dt,
+                { withCredentials:true }
+            );
 
             if (res.data && res.data.message) {
                 setMsg(res.data.message)

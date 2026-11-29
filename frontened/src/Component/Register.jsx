@@ -19,7 +19,10 @@ function Register() {
         const dt = { "n": name, "p": pass, "e": email, "ph": phone };
 
         console.log(dt)
-        const res = await axios.post("http://localhost:5000/register", dt);
+        const res = await axios.post("https://apna-bank-igw9.onrender.com/register", dt,
+                { withCredentials: true }
+
+        );
 
         if (res.data.status) {
             alert("Account Opened Successfully" + name)

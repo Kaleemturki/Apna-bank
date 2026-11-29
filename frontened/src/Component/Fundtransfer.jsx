@@ -30,7 +30,9 @@ function Fund() {
             setMsg("");
             setLoading(true);
             
-            const res = await axios.post("http://localhost:5000/fundt", fnd);
+            const res = await axios.post("https://apna-bank-igw9.onrender.com/fundt", fnd,
+                { withCredentials:true }
+            );
             
             if (res.data && res.data.message) {
                 setMsg(res.data.message);

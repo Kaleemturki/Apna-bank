@@ -30,7 +30,9 @@ function Withdraw() {
 
             setSms("");
 
-            var res = await axios.post("http://localhost:5000/withdrw", way);
+            var res = await axios.post("https://apna-bank-igw9.onrender.com/withdrw", way,
+                { withCredentials:true }
+            );
             console.log(res)
 
             if (res.data && res.data.message) {
@@ -70,7 +72,7 @@ function Withdraw() {
                 <div className="col-md-4 col-10 shadow-lg " style={{ "borderRadius": "30px", "padding": "20px", "fontFamily": "sans-serif", "marginTop": "80px", "marginBottom": "50px" }}>
                     <center><hr /><h4 style={{ fontWeight: "bold" }}> Withdraw Amount</h4></center><hr />
                     <br />
-                    <div class="alert alert-success" role="alert">
+                    <div className="alert alert-success" role="alert">
                         <h3>{sms}</h3>
                     </div>
 

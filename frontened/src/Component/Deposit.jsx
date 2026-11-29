@@ -35,7 +35,9 @@ function Deposit() {
       setSms("");
       setLoading(true);
 
-      const res = await axios.post("http://localhost:5000/deposit", pay);
+      const res = await axios.post("https://apna-bank-igw9.onrender.com/deposit", pay,
+        { withCredentials:true }
+      );
 
       setIsSuccess(true);
       if (res.data && res.data.message) {

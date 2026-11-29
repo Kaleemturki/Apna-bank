@@ -29,7 +29,7 @@ function Accountsum() {
             setMsg("");
             setAccountData(null);
 
-            const res = await axios.post("http://localhost:5000/accountsum", dt,
+            const res = await axios.post("https://apna-bank-igw9.onrender.com/accountsum", dt,
                     { withCredentials: true }
 
             );

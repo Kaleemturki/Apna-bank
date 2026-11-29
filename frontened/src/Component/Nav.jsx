@@ -15,7 +15,10 @@ var [uname,setUName]=useState()
 var checkuser=async ()=>{
 
             var
-             res = await axios.get("http://localhost:5000/checksession");
+             res = await axios.get("https://apna-bank-igw9.onrender.com/checksession",
+                    { withCredentials: true }
+
+             );
             console.log(res.data)
             if(res.data.st)
             {
@@ -32,7 +35,9 @@ var checkuser=async ()=>{
     checkuser()
 
     var getlogout= async ()=>{
-        var res=await axios.get("http://localhost:5000/lout")
+        var res=await axios.get("https://apna-bank-igw9.onrender.com/lout",
+            { withCredentials:true }
+        )
         
         alert("Logout Successfully")
         nav("/")
@@ -80,12 +85,13 @@ var checkuser=async ()=>{
 
                                         Welcome &emsp; {uname}
                                         &emsp; 
-                                    <Link
-                                        className="btn btn-danger text-light"
-                                        onClick={()=>getlogout()}
-                                    >
-                                        Logout
-                                    </Link>
+                                    
+                                   <button
+                                            className="btn btn-danger text-light"
+                                            onClick={getlogout}
+                                        >
+                                            Logout
+                                        </button>
                                   </div>
                                   :      
 

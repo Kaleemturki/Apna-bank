@@ -26,7 +26,9 @@ function Create() {
             return;
         }
 
-        var resData = await axios.get("http://localhost:5000/getall");
+        var resData = await axios.get("https://apna-bank-igw9.onrender.com/getall",
+            {withCredentials:true}
+        );
         var x = resData.data.length;
         var ac = "SBI";
 
@@ -53,7 +55,9 @@ function Create() {
 
         }
         console.log("serviring", dt)
-        var res = await axios.post("http://localhost:5000/create", dt)
+        var res = await axios.post("https://apna-bank-igw9.onrender.com/create", dt,
+            { withCredentials:true }
+        )
         setSms("Account Opened with acount = " + ac)
             nav("/login");
 
@@ -72,7 +76,7 @@ function Create() {
                      <center><hr /><h4 style={{ "fontWeight": "bold" }}> Create Your Account</h4></center><hr />
                     
 
-                    <div class="alert alert-success" role="alert">
+                    <div className="alert alert-success" role="alert">
                         <h3>{sms}</h3>
 
                     </div>
