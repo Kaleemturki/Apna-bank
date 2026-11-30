@@ -1,44 +1,42 @@
-import React,{useState,useEffect} from "react";
-import { Link ,useNavigate} from "react-router-dom";
+import { useState } from "react";
+import { Link, useNavigate } from "react-router-dom";
 import axios from "axios";
 
 
 function Nav() {
 
-    const nav=useNavigate();
+    const nav = useNavigate();
 
 
-var [st,setSt]=useState(false)
-var [uname,setUName]=useState()
-    
+    var [st, setSt] = useState(false)
+    var [uname, setUName] = useState()
 
-var checkuser=async ()=>{
 
-            var
-             res = await axios.get("https://apna-bank-igw9.onrender.com/checksession",
-                    { withCredentials: true }
+    var checkuser = async () => {
 
-             );
-            console.log(res.data)
-            if(res.data.st)
-            {
-                setSt(true)
-                setUName(res.data.uname)
-            }
-            else
-            {
-                setSt(false)
-                setUName("")
-            }
+        var
+            res = await axios.get("https://apna-bank-igw9.onrender.com/checksession",
+                { withCredentials: true }
+
+            );
+        console.log(res.data)
+        if (res.data.st) {
+            setSt(true)
+            setUName(res.data.uname)
+        }
+        else {
+            setSt(false)
+            setUName("")
+        }
 
     }
     checkuser()
 
-    var getlogout= async ()=>{
-        var res=await axios.get("https://apna-bank-igw9.onrender.com/lout",
-            { withCredentials:true }
+    var getlogout = async () => {
+        await axios.get("https://apna-bank-igw9.onrender.com/lout",
+            { withCredentials: true }
         )
-        
+
         alert("Logout Successfully")
         nav("/")
 
@@ -78,54 +76,54 @@ var checkuser=async ()=>{
 
                                 </ul>
 
-                                    {
-                                        st?
+                                {
+                                    st ?
 
-                                <div className="ms-auto text-white">
+                                        <div className="ms-auto text-white">
 
-                                        Welcome &emsp; {uname}
-                                        &emsp; 
-                                    
-                                   <button
-                                            className="btn btn-danger text-light"
-                                            onClick={getlogout}
-                                        >
-                                            Logout
-                                        </button>
-                                  </div>
-                                  :      
+                                            Welcome &emsp; {uname}
+                                            &emsp;
 
-                                <div className="ms-auto">
+                                            <button
+                                                className="btn btn-danger text-light"
+                                                onClick={getlogout}
+                                            >
+                                                Logout
+                                            </button>
+                                        </div>
+                                        :
 
-                                    <Link
-                                        className="btn btn-light text-primary"
-                                        to="/login"
-                                    >
-                                        Login
-                                    </Link> &emsp;
+                                        <div className="ms-auto">
 
-                                     <Link
-                                        className="btn btn-success text-dark"
-                                        to="/register"
-                                    >
-                                        SignUp
-                                    </Link>
+                                            <Link
+                                                className="btn btn-light text-primary"
+                                                to="/login"
+                                            >
+                                                Login
+                                            </Link> &emsp;
 
-
+                                            <Link
+                                                className="btn btn-success text-dark"
+                                                to="/register"
+                                            >
+                                                SignUp
+                                            </Link>
 
 
 
 
 
-                                </div>
-}
+
+
+                                        </div>
+                                }
 
                             </div>
                         </div>
 
                     </nav>
-                    <br/>
-                                        <img src="2.jpeg" className="img-fluid w-70 " alt="Bank" />
+                    <br />
+                    <img src="2.jpeg" className="img-fluid w-70 " alt="Bank" />
 
 
 

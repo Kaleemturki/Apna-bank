@@ -7,7 +7,7 @@ function Register() {
     const [pass, setPass] = useState()
     const [email, setEmail] = useState()
     const [phone, setPhone] = useState()
-    const [sms, SetSms] = useState()
+    const [sms] = useState()
 
 
     var nav = useNavigate()

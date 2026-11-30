@@ -92,7 +92,7 @@ function Home() {
                                     alignItems: "center",
                                     justifyContent: "center"
                                 }}
-                            ></i>       
+                            ></i>
 
                             <div>
                                 <p className="p"><b>Your money, your Control!</b></p>
@@ -100,62 +100,62 @@ function Home() {
                         </div>
                         <div class="carousel-item">
 
-                             <i
-                        className="fa-solid fa-scale-unbalanced "
-                        style={{
-                            borderRadius: "50%",
-                            width: "90px",
-                            height: "90px",
-                            fontSize: "80px",
-                            backgroundColor: "white",
-                            color: "rgb(255,212,59)",
-                            display: "inline-flex",
-                            alignItems: "center",
-                            justifyContent: "center"
-                        }}
-                    ></i>
+                            <i
+                                className="fa-solid fa-scale-unbalanced "
+                                style={{
+                                    borderRadius: "50%",
+                                    width: "90px",
+                                    height: "90px",
+                                    fontSize: "80px",
+                                    backgroundColor: "white",
+                                    color: "rgb(255,212,59)",
+                                    display: "inline-flex",
+                                    alignItems: "center",
+                                    justifyContent: "center"
+                                }}
+                            ></i>
                             <div>
                                 <p className="p"><b>Banking Made Simple And Secure!</b></p>
                             </div>
                         </div>
                         <div class="carousel-item" data-bs-interval="1900">
 
-                              <i
-                        className="fa-solid fa-vault "
-                        style={{
-                            borderRadius: "50%",
-                            width: "90px",
-                            height: "90px",
-                            fontSize: "80px",
-                            backgroundColor: "white",
-                            color: "rgb(255,212,59)",
-                            display: "inline-flex",
-                            alignItems: "center",
-                            justifyContent: "center"
-                        }}
-                    ></i>
+                            <i
+                                className="fa-solid fa-vault "
+                                style={{
+                                    borderRadius: "50%",
+                                    width: "90px",
+                                    height: "90px",
+                                    fontSize: "80px",
+                                    backgroundColor: "white",
+                                    color: "rgb(255,212,59)",
+                                    display: "inline-flex",
+                                    alignItems: "center",
+                                    justifyContent: "center"
+                                }}
+                            ></i>
 
-                            
+
                             <div>
                                 <p className="p"><b>Fast, Safe, Digital Banking!</b></p>
                             </div>
                         </div>
                         <div class="carousel-item" data-bs-interval="1900">
 
-                              <i
-                        className="fa-solid fa-robot "
-                        style={{
-                            borderRadius: "50%",
-                            width: "90px",
-                            height: "90px",
-                            fontSize: "80px",
-                            backgroundColor: "white",
-                            color: "rgb(255,212,59)",
-                            display: "inline-flex",
-                            alignItems: "center",
-                            justifyContent: "center"
-                        }}
-                    ></i>
+                            <i
+                                className="fa-solid fa-robot "
+                                style={{
+                                    borderRadius: "50%",
+                                    width: "90px",
+                                    height: "90px",
+                                    fontSize: "80px",
+                                    backgroundColor: "white",
+                                    color: "rgb(255,212,59)",
+                                    display: "inline-flex",
+                                    alignItems: "center",
+                                    justifyContent: "center"
+                                }}
+                            ></i>
 
 
                             <div>
@@ -164,20 +164,20 @@ function Home() {
                         </div>
                         <div class="carousel-item" data-bs-interval="1900">
 
-                              <i
-                        className="fa-solid fa-user-lock "
-                        style={{
-                            borderRadius: "50%",
-                            width: "90px",
-                            height: "90px",
-                            fontSize: "80px",
-                            backgroundColor: "white",
-                            color: "rgb(255,212,59)",
-                            display: "inline-flex",
-                            alignItems: "center",
-                            justifyContent: "center"
-                        }}
-                    ></i>
+                            <i
+                                className="fa-solid fa-user-lock "
+                                style={{
+                                    borderRadius: "50%",
+                                    width: "90px",
+                                    height: "90px",
+                                    fontSize: "80px",
+                                    backgroundColor: "white",
+                                    color: "rgb(255,212,59)",
+                                    display: "inline-flex",
+                                    alignItems: "center",
+                                    justifyContent: "center"
+                                }}
+                            ></i>
 
 
                             <div>
@@ -196,29 +196,29 @@ function Home() {
                     </button>
                     <br />
                 </div>
-            </div><br /><br/>
+            </div><br /><br />
 
 
             <div className="row">
                 <div className="col-md-2"></div>
                 <div className="col-md-2 col-3  " style={{ "borderRadius": "20px", padding: "10px", "height": "180px", "textAlign": "center" }}><br />
-                    <img src="withdraw.png" style={{ "borderRadius": "50%", width: "60px", height: "60px" }} />
+                    <img src="withdraw.png" alt="withdraw amount" style={{ "borderRadius": "50%", width: "60px", height: "60px" }} />
                     <Link className="nav-link active p" to="/withdraw" style={{ "color": "black", fontWeight: "bold" }}>Withdraw Amount</Link><br />
                 </div>
-                
+
                 <div className="col-md-2 col-3  " style={{ "borderRadius": "20px", padding: "10px", "height": "180px", "textAlign": "center" }}><br />
-                    <img src="dep.png" style={{ "borderRadius": "50%", width: "60px", height: "60px" }} />
+                    <img src="dep.png" alt="Deposit Amount" style={{ "borderRadius": "50%", width: "60px", height: "60px" }} />
                     <Link className="nav-link active p" to="/deposit" style={{ "color": "black", fontWeight: "bold" }}>Deposit Amount</Link>
                     <br />
                 </div>
-                
+
                 <div className="col-md-2 col-3  " style={{ "borderRadius": "20px", padding: "10px", "height": "180px", "textAlign": "center" }}><br />
-                    <img src="transfer.png" style={{ "borderRadius": "50%", width: "60px", height: "60px" }} />
+                    <img src="transfer.png" alt="Fund Transfer" style={{ "borderRadius": "50%", width: "60px", height: "60px" }} />
                     <Link className="nav-link active p" to="/fund" style={{ "color": "black", fontWeight: "bold" }}>FundTransfer</Link>
                 </div>
-                
+
                 <div className="col-md-2 col-3  " style={{ "borderRadius": "20px", padding: "10px", "height": "180px", "textAlign": "center" }}><br />
-                    <img src="pin.png" style={{ "borderRadius": "50%", width: "60px", height: "60px" }} />
+                    <img src="pin.png" alt="PIN Change" style={{ "borderRadius": "50%", width: "60px", height: "60px" }} />
                     <Link className="nav-link active p" to="/pin" style={{ "color": "black", fontWeight: "bold" }}>Pin Change.</Link><br />
                 </div>
             </div>
@@ -226,33 +226,33 @@ function Home() {
             <div className="row">
                 <div className="col-md-3"></div>
                 <div className="col-md-3 col-3" style={{ "borderRadius": "20px", padding: "10px", "height": "180px", "textAlign": "center" }}>
-                    <img src="summary.png" style={{ "borderRadius": "50%", width: "60px", height: "80px" }} />
+                    <img src="summary.png" alt="Account Summary" style={{ "borderRadius": "50%", width: "60px", height: "80px" }} />
                     <Link className="nav-link active p" to="/accountsum" style={{ "color": "black", fontWeight: "bold" }}>Account Summary</Link>
 
-           </div>
-           <br/>
+                </div>
+                <br />
 
-            <div className="col-md-2 col-3" style={{ "borderRadius": "20px", padding: "10px", "height": "180px", "textAlign": "center" }}>
-                    <img src="Balance.png" style={{ "borderRadius": "50%", width: "100px", height: "80px" }} />
+                <div className="col-md-2 col-3" style={{ "borderRadius": "20px", padding: "10px", "height": "180px", "textAlign": "center" }}>
+                    <img src="Balance.png" alt="Balance Summary" style={{ "borderRadius": "50%", width: "100px", height: "80px" }} />
                     <Link className="nav-link active p" to="/balance" style={{ "color": "black", fontWeight: "bold" }}>Balance Summary</Link>
 
-           </div>
-           
+                </div>
+
 
 
 
             </div>
-            
-            
-            
+
+
+
             <br />
-            <br/>
+            <br />
             <div className="row">
                 <div className="col" style={{ "padding": "20px", "color": "whitesmoke", "backgroundColor": "rgb(190,0,0", "textAlign": "center", "fontFamily": "-apple-system", "position": "absolute" }}>
                     <p>Secure, fast and reliable banking at your fingertips -- manage your finances anytime with ease and confidence on our trusted digital platform.<br />For assistance, contact |📧:support@apnabank.com ||📞:+91 85962 35245.<br />©️2026 ApnaBank.<br />All Rights Reserved.</p>
                 </div>
             </div>
-                       
+
         </div>
     )
 }

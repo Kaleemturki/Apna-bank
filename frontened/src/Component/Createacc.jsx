@@ -55,7 +55,7 @@ function Create() {
 
         }
         console.log("serviring", dt)
-        var res = await axios.post("https://apna-bank-igw9.onrender.com/create", dt,
+        await axios.post("https://apna-bank-igw9.onrender.com/create", dt,
             { withCredentials:true }
         )
         setSms("Account Opened with acount = " + ac)
