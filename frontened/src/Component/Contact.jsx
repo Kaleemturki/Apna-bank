@@ -6,7 +6,7 @@ function Contact(){
                 <div className="col-md-3 col-1"></div>
                 <div className="col-md-6 col-10 shadow-lg" style={{ "padding": "25px", "borderRadius": "25px", "textAlign": "center", "fontFamily": "sans-serif", "marginTop": "80px", "marginBottom":"50px"}}>
                     <br/>
-                    <center><hr/><h4 style={{"fontWeight":"bold"}}><img src="Abg.png" style={{ "borderRadius": "50%", height: "50px", width: "50px" }} /> 📞Contact us:</h4><hr/></center>
+                    <center><hr/><h4 style={{"fontWeight":"bold"}}><img src="Abg.png" alt="About Apna Bank" style={{ "borderRadius": "50%", height: "50px", width: "50px" }} /> 📞Contact us:</h4><hr/></center>
                     <br/>
                     <p>We're here to assist you with all your banking needs. If you have any questions, concerns or need support, 
                         feel free to reach out to us anytime. Our dedicated support team ensure secure, reliable and quick assistant for all your queries.

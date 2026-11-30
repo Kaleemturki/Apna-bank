@@ -8,7 +8,7 @@ function About(){
                 <div className="col-md-3 col-1"></div>
                 <div className="col-md-6 col-10 shadow-lg" style={{ "padding": "20px", "borderRadius": "20px", "textAlign": "center", "fontFamily": "sans-serif", "marginTop": "100px", "marginBottom":"50px"}}>
                     <br />
-                    <hr /><h4 style={{ "fontWeight": "bold" }}><img src="Abg.png" style={{ "borderRadius": "50%", height: "50px", width: "50px" }} /> About our Banking System</h4><hr />
+                    <hr /><h4 style={{ "fontWeight": "bold" }}><img src="Abg.png" alt="About Apna Bank" style={{ "borderRadius": "50%", height: "50px", width: "50px" }} /> About our Banking System</h4><hr />
                     <br />
                     <p>Online Banking connects a customer's account to a secure, oftrn mobile responsive, web-based system, allowing for digital, real time banking oprations.
                         <br /><br /><br /><br />
