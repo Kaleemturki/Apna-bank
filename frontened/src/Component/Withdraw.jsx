@@ -51,9 +51,9 @@ function Withdraw() {
             }
 
 
-            if (error.response && error.response.data && error.response.data.message) {
-                setSms(error.response.data.message);
-            }
+            if (error.response?.data?.message) {
+        setSms(error.response.data.message);
+    }
 
             else {
                 setSms("Something went Wrong. Plz try Again")

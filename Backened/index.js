@@ -193,7 +193,7 @@ app.post("/withdrw", async function (req, res) {
         const Account = await account.findOne({ acno: acno, pin: pin });
 
         if (!Account) {
-            return res.status(401).json({ message: "Invalid Account or pin " })
+            return res.status(400).json({ message: "Invalid Account or pin " })
         }
 
         var currentBalance = Number(Account.amount) || 0;
