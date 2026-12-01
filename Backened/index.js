@@ -295,7 +295,7 @@ app.post("/register", async function (req, res) {
     var name = req.body.n
     var pass = req.body.p
     var email = req.body.e
-    var phone = req.body.p
+    var phone = req.body.ph
 
 
     var dt = { name: name, pass: pass, email: email, phone: phone }
@@ -362,7 +362,7 @@ app.post("/login", async function (req, res) {
 
         const { name, pass } = req.body;
 
-        var user = await userregis.findOne({ name: name, pass: pass });
+        var user = await userregis.findOne({ name: name});
 
         if (user) {
             console.log("Successfully logged in: " + name);
