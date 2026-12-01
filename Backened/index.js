@@ -17,6 +17,8 @@ app.use(cors({
     origin:
     [ "https://apna-bank-eight.vercel.app",
                 "http://localhost:3000",
+                        "https://apna-bank-agto1st3c-kaleemturkis-projects.vercel.app",
+
 
      ],
     credentials: true
