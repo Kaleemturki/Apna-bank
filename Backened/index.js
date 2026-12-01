@@ -359,42 +359,53 @@ app.post("/fundt", async function (req, res) {
 
 app.post("/login", async function (req, res) {
     try {
+        const name = String(req.body.name || "").trim();
+        const pass = String(req.body.pass || "").trim();
 
-        const { name, pass } = req.body;
+        console.log("Database:", mongoose.connection.name);
+        console.log("Collection:", userregis.collection.name);
+        console.log("Entered username:", name);
 
-        var user = await userregis.findOne({ name: name, pass: pass });
+        const user = await userregis.findOne({ name: name });
+
+        console.log("User found:", !!user);
 
         if (user) {
-            console.log("Successfully logged in: " + name);
+            console.log("Password matched:", user.pass === pass);
+        }
+
+        if (user && user.pass === pass) {
 
             req.session.userId = user._id;
-            req.session.username = user.name
-            console.log(user._id)
+            req.session.username = user.name;
 
             req.session.save(function (err) {
                 if (err) {
-                    console.error("Session save error:", err);
-                    return res.status(500).json({ message: "Session storage failed" });
+                    console.log(err);
+                    return res.status(500).json({
+                        message: "Session storage failed"
+                    });
                 }
 
-                console.log("Session is securely saved as = " + req.session.loguser);
-                return res.json({ message: "Login Successful", success: true, username: user.name });
-                
+                return res.json({
+                    message: "Login Successful",
+                    success: true,
+                    username: user.name
+                });
             });
 
-
-
         } else {
-
-            res.status(401).json({ message: "Invalid credentials", success: false });
+            return res.status(401).json({
+                message: "Invalid credentials",
+                success: false
+            });
         }
+
     } catch (err) {
-        console.log("Error in login: " + err);
+        console.log("Login error:", err);
         res.status(500).json({ message: "Server error" });
     }
 });
-
-
 //for the session 
 
 app.get('/checksession', (req, res) => {
