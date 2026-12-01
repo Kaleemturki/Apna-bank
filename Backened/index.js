@@ -362,7 +362,7 @@ app.post("/login", async function (req, res) {
 
         const { name, pass } = req.body;
 
-        var user = await userregis.findOne({ name: name});
+        var user = await userregis.findOne({ name: name, pass: pass });
 
         if (user) {
             console.log("Successfully logged in: " + name);
