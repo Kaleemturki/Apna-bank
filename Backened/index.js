@@ -7,7 +7,6 @@ const cors = require('cors');
 const mongoose = require('mongoose');
 require('dotenv').config();
 
-const register = require('./register');
 const userregis = require('./register');
 
 const session = require('express-session');
@@ -44,17 +43,24 @@ app.use(session({
 
 const connectDB = async () => {
     try {
-        await mongoose.connect(process.env.MONGO_URL)
+        await mongoose.connect(process.env.MONGO_URL);
 
+        console.log("MongoDB Atlas connected");
+        console.log("Database:", mongoose.connection.name);
+        console.log("Collection:", userregis.collection.name);
 
-        console.log("Mongodb ATlas connected");
-    }
-    catch (error) {
-        console.error("connection failed", error.message);
+        const testUser = await userregis.findOne({
+            name: "kaleem"
+        });
+
+        console.log("DATABASE TEST:", testUser);
+
+    } catch (error) {
+        console.error("Connection failed:", error.message);
     }
 };
-connectDB();
 
+connectDB();
 // Add this route to fix the 404 or to check data whether it has 1 or 0 Ac SBi  then react take axios put localhost500
 app.get("/getall", async (req, res) => {
     try {
