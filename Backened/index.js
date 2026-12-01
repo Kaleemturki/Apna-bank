@@ -15,20 +15,29 @@ const account = require('./account');
 var app = express()
 
 app.use(cors({
-    origin: "http://localhost:3000",
+    origin:
+    [ "https://apna-bank-eight.vercel.app",
+                "http://localhost:3000",
+
+     ],
     credentials: true
 }));
 app.use(express.json());
 
+app.set("trust proxy", 1);
+
+
 app.use(session({
     secret: "abcdkkkk",
-    saveUninitialized: true,
-    resave: true,
+    saveUninitialized: false,
+    resave: false,
 
     cookie: {
         httpOnly: true,
-        secure: false,
-        sameSite: "lax"
+        secure: true,
+        sameSite: "none",
+        maxAge: 24 * 60 * 60 * 1000
+
     }
 }));
 

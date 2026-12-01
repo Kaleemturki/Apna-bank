@@ -40,6 +40,9 @@ function Login() {
 
                 setSms(res.data.message);
 
+                // Notify Navbar that login was successful
+            window.dispatchEvent(new Event("auth-change"));
+
                 nav("/");
             }
             else {
